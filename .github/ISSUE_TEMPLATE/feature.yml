@@ -5,7 +5,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        English, about one screen, nothing invented. The issue starts in **Grooming**; it moves to Todo after `refine-issue` leaves no question (eodagents › knowledge/ai-way-of-working.md › Ready gate). Behaviour, not implementation: code goes under Pointers, marked unverified.
+        English, about one screen, nothing invented. The issue starts in **Grooming**; it moves to Todo after `refine-issue` leaves no question (eodagents › knowledge/ai-way-of-working.md › Ready gate). Behaviour, not implementation: name no file, function, table or fix. Technical content is added in Todo, by the technical pass of `refine-issue`.
   - type: textarea
     id: summary
     attributes:
@@ -51,13 +51,7 @@ body:
     validations:
       required: true
   - type: textarea
-    id: pointers
-    attributes:
-      label: Pointers (unverified)
-      description: Files, components or settings found while writing, as leads for the developer, not the design. Say when you checked.
-      placeholder: "`<repo>/<path>` (checked on <date>)"
-  - type: textarea
     id: links
     attributes:
       label: Links / references / screenshots
-      description: 'Screens, staging links, related issues, the backend sub-issue that carries the contract. "Ref: HubSpot ticket <Ticket ID>" only on the projectmanagement issue of a support ticket.'
+      description: 'Screens, staging links, related issues. "Ref: HubSpot ticket <Ticket ID>" only on the projectmanagement issue of a support ticket.'

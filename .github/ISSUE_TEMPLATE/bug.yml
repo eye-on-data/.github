@@ -5,7 +5,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        English, about one screen, nothing invented, no customer data or secrets. The issue starts in **Grooming**; it moves to Todo after `refine-issue` leaves no question (eodagents › knowledge/ai-way-of-working.md › Ready gate). Code you found goes under Pointers, marked unverified.
+        English, about one screen, nothing invented, no customer data or secrets. The issue starts in **Grooming**; it moves to Todo after `refine-issue` leaves no question (eodagents › knowledge/ai-way-of-working.md › Ready gate). Describe what you observed, not the cause in the code or a fix: technical content is added in Todo, by the technical pass of `refine-issue`.
   - type: textarea
     id: summary
     attributes:
@@ -56,10 +56,4 @@ body:
     id: logs
     attributes:
       label: Relevant logs and/or screenshots
-      description: Logs, request id, screenshots with fictitious or anonymised data.
-  - type: textarea
-    id: pointers
-    attributes:
-      label: Pointers (unverified)
-      description: 'Only what you actually found (a line of code, a config), as leads for the developer, not the fix. Say when you checked. "Ref: HubSpot ticket <Ticket ID>" only on the projectmanagement issue of a support ticket.'
-      placeholder: "`<repo>/<path>` (checked on <date>)"
+      description: 'Logs, request id, screenshots with fictitious or anonymised data. "Ref: HubSpot ticket <Ticket ID>" only on the projectmanagement issue of a support ticket.'
