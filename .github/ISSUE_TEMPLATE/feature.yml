@@ -5,7 +5,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        English, about one screen, nothing invented. The issue starts in **Grooming**; it moves to Todo after `refine-issue` leaves no question (eodagents › knowledge/ai-way-of-working.md › Ready gate). Behaviour, not implementation: name no file, function, table or fix. Technical content is added in Todo, by the technical pass of `refine-issue`.
+        English, about one screen, nothing invented. The issue starts in **Grooming**; it moves to Todo after `refine-issue` leaves no question (eodagents › knowledge/ai-way-of-working.md › Ready gate). Behaviour, not implementation: name no file, function, table or fix. A code lead you already have goes in a separate comment "Technical leads (unverified)" with the date; the implementation plan is added in Todo, by the technical pass of `refine-issue`.
   - type: textarea
     id: summary
     attributes:

@@ -5,7 +5,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        English, about one screen, nothing invented, no customer data or secrets. The issue starts in **Grooming**; it moves to Todo after `refine-issue` leaves no question (eodagents › knowledge/ai-way-of-working.md › Ready gate). Describe what you observed, not the cause in the code or a fix: technical content is added in Todo, by the technical pass of `refine-issue`.
+        English, about one screen, nothing invented, no customer data or secrets. The issue starts in **Grooming**; it moves to Todo after `refine-issue` leaves no question (eodagents › knowledge/ai-way-of-working.md › Ready gate). Describe what you observed, not the cause in the code or a fix: a cause you suspect goes in a separate comment "Technical leads (unverified)" with the date, and the implementation plan is added in Todo, by the technical pass of `refine-issue`.
   - type: textarea
     id: summary
     attributes:
