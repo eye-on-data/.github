@@ -1,16 +1,23 @@
 name: Epic
-description: An umbrella over sub-issues that carries the scope and the phasing. Requirements live in the sub-issues.
+description: "The top level: a project or deal and why it exists. Bundles phases and issues; holds no approach or tasks."
 type: Epic
 body:
   - type: markdown
     attributes:
       value: |
-        English, about one screen. Link the work as GitHub sub-issues, not as a hand-written list. An epic is not refined itself; its sub-issues pass the Ready gate one by one.
+        English, one screen. **Only the why and the boundaries:** no approach, no tasks, no technical design; those go in the Phases and issues below it. Three levels: Epic → Phase, Feature, Bug or Task → Sub-issue, linked as GitHub sub-issues, never as a list here. An Epic has no Version and is not refined. Its folder `projectmanagement/epics/<n>-<slug>/` holds a one-page README and `decisions.md`, nothing more (eodagents › knowledge/decisions/2026-12-three-levels-epic-issue-sub-issue.md).
   - type: textarea
-    id: goal
+    id: why
     attributes:
-      label: Goal
-      description: What the epic achieves as a whole, and the phasing in one or two sentences.
+      label: Why
+      description: The problem, for whom, and whose evidence says it matters. For a customer project, what the customer ordered and what they use it for.
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Outcome
+      description: What counts as done for the epic as a whole, measurable where possible (a result for the customer, a number before and after). Not a list of deliverables.
     validations:
       required: true
   - type: textarea
@@ -23,9 +30,23 @@ body:
     validations:
       required: true
   - type: textarea
+    id: constraints
+    attributes:
+      label: Constraints
+      description: Hard dates, budget or capacity limits, and conditions set by the customer or the law. Leave empty when there are none.
+  - type: textarea
     id: decisions
     attributes:
       label: Decisions to take
       description: Open points that are not a sub-issue, with who and by when.
       placeholder: |
         - [ ] <open point> (who, by when)
+  - type: textarea
+    id: links
+    attributes:
+      label: Links
+      description: 'One "Ref: HubSpot deal <name or id>" line per deal of the project (amounts and contacts stay in HubSpot), the Drive project folder and the epic folder.'
+      placeholder: |
+        Ref: HubSpot deal ...
+        Drive: 10. Projects and References/10.1 Lopende projecten/<project code>
+        Plan: projectmanagement/epics/<n>-<slug>/

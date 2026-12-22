@@ -5,7 +5,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        English, about one screen, nothing invented. The issue starts in **Grooming**; it moves to Todo after `refine-issue` leaves no question (eodagents › knowledge/ai-way-of-working.md › Ready gate).
+        English, about one screen, nothing invented. The issue starts in **Grooming**; it moves to Todo after `refine-issue` leaves no question (eodagents › knowledge/ai-way-of-working.md › Ready gate). Hang it under its Phase or Epic as a sub-issue (three levels: Epic → Phase, Feature, Bug or Task → Sub-issue); a support ticket goes under the customer's Epic when it concerns that project.
   - type: dropdown
     id: ends-in
     attributes:
@@ -22,7 +22,7 @@ body:
     id: goal
     attributes:
       label: Goal
-      description: What we want to achieve, or find out, decide or obtain, and why now.
+      description: What we want to achieve, or find out, decide or obtain, and why now; the problem and whose evidence says it matters.
     validations:
       required: true
   - type: textarea
@@ -34,7 +34,7 @@ body:
     id: approach
     attributes:
       label: Approach
-      description: The question to answer / the options / from whom, as fits "Ends in". For a change, what has to be different afterwards, not how. Name no file, function or design, the implementation plan and a contract are written in Todo, by the technical pass of `refine-issue`.
+      description: The question to answer / the options / from whom, as fits "Ends in". For a change, what has to be different afterwards, not how. Name no file, function or design, the implementation plan and a contract are written in Todo, by the technical pass of `refine-issue`. For a change, also the alternative considered and rejected (doing nothing counts).
   - type: textarea
     id: dod
     attributes:
@@ -47,8 +47,9 @@ body:
     id: risks
     attributes:
       label: Risks / dependencies
-      description: What could break, what this depends on, migration or downtime. The risk class with its reason. A decision or request also names its deadline as an absolute date and who decides or delivers.
+      description: What could break, what this depends on, migration or downtime. The risk class with its reason. A decision or request also names its deadline as an absolute date and who decides or delivers; any other task ends with who decides whether it goes ahead.
       placeholder: |
         ...
 
         Risk class: <High | Medium | Low>, because <one reason>.
+        Decides: <name>

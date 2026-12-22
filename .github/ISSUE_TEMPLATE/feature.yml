@@ -5,25 +5,27 @@ body:
   - type: markdown
     attributes:
       value: |
-        English, about one screen, nothing invented. The issue starts in **Grooming**; it moves to Todo after `refine-issue` leaves no question (eodagents › knowledge/ai-way-of-working.md › Ready gate). Behaviour, not implementation: name no file, function, table or fix. Technical content is added in Todo, by the technical pass of `refine-issue`.
+        English, about one screen, nothing invented. The issue starts in **Grooming**; it moves to Todo after `refine-issue` leaves no question (eodagents › knowledge/ai-way-of-working.md › Ready gate). Behaviour, not implementation: name no file, function, table or fix. Technical content is added in Todo, by the technical pass of `refine-issue`. Hang it under its Phase or Epic as a sub-issue (three levels: Epic → Phase, Feature, Bug or Task → Sub-issue); a support ticket goes under the customer's Epic when it concerns that project.
   - type: textarea
     id: summary
     attributes:
       label: Summary
-      description: Who needs this and why (role; customer anonymised unless naming is needed and allowed). What the user does today, and where the time is lost. Then the use cases.
+      description: Who needs this and why (role; customer anonymised unless naming is needed and allowed). What the user does today, and where the time is lost, and whose evidence says it matters. Then the use cases, and as the last line who decides whether it goes ahead.
       placeholder: |
         ...
 
         ### Use cases
 
         - As a <role> I want <what> so that <why>.
+
+        Decides: <name>
     validations:
       required: true
   - type: textarea
     id: benefits
     attributes:
       label: Benefits
-      description: "Concrete: time saved, errors avoided, number of users, commercial relevance."
+      description: "Concrete: time saved, errors avoided, number of users, commercial relevance. Then the alternative considered and rejected (doing nothing counts), in one sentence."
   - type: textarea
     id: requirements
     attributes:
