@@ -1,0 +1,33 @@
+name: Phase
+description: A part of an epic that delivers a usable result by a date; bundles sub-issues.
+type: Phase
+body:
+  - type: markdown
+    attributes:
+      value: |
+        English, half a screen. A Phase sits under one Epic, as its sub-issue, and holds no requirements of its own: the work goes in its sub-issues (Feature, Bug or Task). Set **Start Date** and **End Date** on the board; no Version, the sub-issues carry it. A Phase is not refined. When you add a phase, add it to the epic's board view filter.
+  - type: textarea
+    id: goal
+    attributes:
+      label: Goal
+      description: What is usable at the end of this phase, for whom, and by when (a date or a trigger).
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope / not in scope
+      placeholder: |
+        - In: ...
+        - Not in: ... (belongs to another phase or is out of the epic)
+    validations:
+      required: true
+  - type: textarea
+    id: done
+    attributes:
+      label: Done when
+      description: The result from the user's side, as Given / When / Then, checkable without reading code.
+      placeholder: |
+        - [ ] Given <state>, when <action>, then <result>
+    validations:
+      required: true
